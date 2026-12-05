@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=lyngflix.xyz&sz=%size%",
-        "fileHash": "sha256-c8373f73a56ee4bc55f8cf7e3387b2ca792bc7959b8c7effed40081871f77bad",
+        "fileHash": "sha256-08dec586255a2d9cabc44d6aeaa85e8327d311b1b86d63ee1727b8eeee186d47",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/hoangtin14/hhrp",
-        "fileSize": 25111,
+        "fileSize": 24981,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -15,7 +15,7 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "LyngFlix",
         "description": "LyngFlix \u2014 Phim l\u1ebb, phim b\u1ed9, ho\u1ea1t h\u00ecnh Vietsub, Thuy\u1ebft Minh, L\u1ed3ng Ti\u1ebfng",
         "url": "https://raw.githubusercontent.com/hoangtin14/hhrp/main/LyngFlix.cs3",
@@ -23,10 +23,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=phimmoic.biz&sz=%size%",
-        "fileHash": "sha256-123c7e5847796a682bb6e286172fc114052966a7e3d4d0cc77fd16342c13cd3a",
+        "fileHash": "sha256-1d6ed2caf1d358512e33c3ffa78a323184ac6171cb3b0ba7741b61404ed14f32",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/hoangtin14/hhrp",
-        "fileSize": 28556,
+        "fileSize": 28417,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -36,7 +36,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "PhimMoiC",
         "description": "PhimMoiC \u2014 Phim m\u1edbi Vietsub, Thuy\u1ebft Minh ch\u1ea5t l\u01b0\u1ee3ng cao",
         "url": "https://raw.githubusercontent.com/hoangtin14/hhrp/main/PhimMoiC.cs3",
@@ -44,10 +44,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=yanhh3d.nyc&sz=%size%",
-        "fileHash": "sha256-23b59842d2c02bd45d23185f3ed7775194c56a30342168a222b3fd585a4d1f1a",
+        "fileHash": "sha256-731b6e2dde63c5ad56e9ea8de363b9f7675c584fbbc76f1dea6bf77dc0cd2f70",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/hoangtin14/hhrp",
-        "fileSize": 46275,
+        "fileSize": 46874,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -56,7 +56,7 @@
         "tvTypes": [
             "Anime"
         ],
-        "version": 14,
+        "version": 15,
         "internalName": "YanHH3D",
         "description": "YanHH3D \u2014 Ho\u1ea1t h\u00ecnh Trung Qu\u1ed1c thuy\u1ebft minh/vietsub",
         "url": "https://raw.githubusercontent.com/hoangtin14/hhrp/main/YanHH3D.cs3",
