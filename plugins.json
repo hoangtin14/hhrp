@@ -44,10 +44,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=yanhh3d.nyc&sz=%size%",
-        "fileHash": "sha256-731b6e2dde63c5ad56e9ea8de363b9f7675c584fbbc76f1dea6bf77dc0cd2f70",
+        "fileHash": "sha256-ea0776909fab0409183f4af3233547dbfde76178cf409f156d1e4a474680d842",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/hoangtin14/hhrp",
-        "fileSize": 46874,
+        "fileSize": 46946,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -56,7 +56,7 @@
         "tvTypes": [
             "Anime"
         ],
-        "version": 15,
+        "version": 16,
         "internalName": "YanHH3D",
         "description": "YanHH3D \u2014 Ho\u1ea1t h\u00ecnh Trung Qu\u1ed1c thuy\u1ebft minh/vietsub",
         "url": "https://raw.githubusercontent.com/hoangtin14/hhrp/main/YanHH3D.cs3",
